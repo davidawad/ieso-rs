@@ -1,5 +1,11 @@
 # ieso-rs
 
+Read Ontario's power prices, demand and generation from Rust with no API key.
+
+![Hourly demand from an invented report](docs/showcase/showcase.png)
+
+*Real output on invented sample data; more in [docs/showcase.md](docs/showcase.md).*
+
 Async Rust client for the public reports site of the
 [IESO](https://www.ieso.ca) (Independent Electricity System Operator,
 Ontario). No API key. Typed decoders for the price, demand, generation,
@@ -134,6 +140,10 @@ public service; they are not part of the default test suite.
 
 GPL-3.0-or-later. Not affiliated with or endorsed by the IESO. Check IESO's
 terms of use for your intended use of the data.
+
+## Related crates
+
+No crate on crates.io covers IESO. Checked on crates.io 2026-12-24.
 
 ## Terms, attribution and notices
 
